@@ -1,0 +1,6 @@
+{
+  "name": "Campus Problem Detective",
+  "description": "Real-time campus maintenance operations, AI issue triage, worker dispatch, and student complaint tracking console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

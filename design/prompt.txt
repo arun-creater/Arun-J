@@ -1,0 +1,31 @@
+           CAMPUS PROBLEM DETECTIVE
+                     |
+               LOGIN SYSTEM
+                     |
+          +----------+----------+
+          |          |          |
+        STUDENT     ADMIN      WORKER
+          |          |          |
+          |          |       Go Online
+          |          |          |
+     Report Issue    |          |
+          |          |          |
+          +----> DATABASE <-----+
+                     |
+              New Complaint
+                     |
+                ADMIN PANEL
+                     |
+             Select Online Worker
+                     |
+              Assign Complaint
+                     |
+            REAL-TIME NOTIFICATION
+                     |
+                  WORKER
+                     |
+             Fix Campus Problem
+                     |
+              Update Status
+                     |
+             STUDENT TRACKING You can hotlink images from the html
